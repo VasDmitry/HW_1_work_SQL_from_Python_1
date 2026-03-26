@@ -1,0 +1,252 @@
+# ─────────────────────────────────────────────────────────────
+# 🔐 КОНФИДЕНЦИАЛЬНЫЕ ДАННЫЕ (никогда не коммитьте!)
+# ─────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+config.py
+secrets.py
+*.pem
+*.key
+credentials.json
+
+# ─────────────────────────────────────────────────────────────
+# 🐍 PYTHON
+# ─────────────────────────────────────────────────────────────
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ─────────────────────────────────────────────────────────────
+# 🗄️ БАЗЫ ДАННЫХ И ФАЙЛЫ С ДАННЫМИ
+# ─────────────────────────────────────────────────────────────
+# Локальные SQLite базы
+*.db
+*.sqlite
+*.sqlite3
+
+# Дампы баз данных (если содержат чувствительные данные)
+*.sql
+!migrations/*.sql  # Но разрешаем миграции
+
+# CSV, Excel с данными
+*.csv
+*.xlsx
+*.xls
+!sample_data.csv   # Разрешаем пример данных
+
+# ─────────────────────────────────────────────────────────────
+# 📝 JUPYTER NOTEBOOKS
+# ─────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+!README.ipynb      # Разрешаем конкретные файлы
+
+# ─────────────────────────────────────────────────────────────
+# 🖥️ ОПЕРАЦИОННЫЕ СИСТЕМЫ
+# ─────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ─────────────────────────────────────────────────────────────
+# 📁 ПАПКИ С РЕЗУЛЬТАТАМИ И ОТЧЁТАМИ
+# ─────────────────────────────────────────────────────────────
+# Результаты анализа
+results/
+output/
+exports/
+reports/
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Логи
+*.log
+logs/
+
+# ─────────────────────────────────────────────────────────────
+# 🛠️ IDE И РЕДАКТОРЫ
+# ─────────────────────────────────────────────────────────────
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*.un~
+
+# ─────────────────────────────────────────────────────────────
+# 📦 VIRTUAL ENVIRONMENT (ОБЯЗАТЕЛЬНО!)
+# ─────────────────────────────────────────────────────────────
+venv/
+ENV/
+env/
+.venv
+
+# ─────────────────────────────────────────────────────────────
+# 🔧 КОНФИГУРАЦИЯ ПРОЕКТА
+# ─────────────────────────────────────────────────────────────
+# Если в config.py есть пароли
+config.local.py
+local_config.py
+
+# ─────────────────────────────────────────────────────────────
+# 📊 ДАННЫЕ КЛИЕНТОВ (ОЧЕНЬ ВАЖНО!)
+# ─────────────────────────────────────────────────────────────
+# Если вы работаете с реальными данными клиентов
+client_data.csv
+customers.db
+users.sqlite
+
+# пароль для подключения к бд
+sql_password.py
